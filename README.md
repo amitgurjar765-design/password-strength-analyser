@@ -24,4 +24,4 @@ This project is a Java-based Password Strength Analyzer that checks the strength
    java PasswordStrengthAnalyzer
 
 ## Author
-Adesh Sharma
+Amit gurjar
